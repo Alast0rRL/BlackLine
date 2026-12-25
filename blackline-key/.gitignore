@@ -1,0 +1,12 @@
+# Секреты и локальные конфиги — НЕ коммитить
+firmware/blackline_key/secret.h
+agent/config.ini
+*.log
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
